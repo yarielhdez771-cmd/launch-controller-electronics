@@ -1,2 +1,2 @@
 # launch-controller-electronics
-KiCad schematic and PCB design for the HPRC launch controller.
+KiCad layout design for the HPRC launch controller.
